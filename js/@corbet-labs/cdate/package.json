@@ -9,7 +9,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/corbet-foss/cdate.git",
+    "url": "git+https://git.corbet.ch/corbet-libre/cdate.git",
     "directory": "js/@corbet-labs/cdate"
   },
   "type": "module",
@@ -56,9 +56,9 @@
   "engines": {
     "node": ">=20"
   },
-  "homepage": "https://github.com/corbet-foss/cdate#readme",
+  "homepage": "https://git.corbet.ch/corbet-libre/cdate",
   "bugs": {
-    "url": "https://github.com/corbet-foss/cdate/issues"
+    "url": "https://git.corbet.ch/corbet-libre/cdate/issues"
   },
   "keywords": [
     "i18n",

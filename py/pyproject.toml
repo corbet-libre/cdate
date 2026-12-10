@@ -15,9 +15,9 @@ classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS In
 
 
 [project.urls]
-Homepage = "https://github.com/corbet-foss/cdate#readme"
-Repository = "https://github.com/corbet-foss/cdate"
-Issues = "https://github.com/corbet-foss/cdate/issues"
+Homepage = "https://git.corbet.ch/corbet-libre/cdate"
+Repository = "https://git.corbet.ch/corbet-libre/cdate"
+Issues = "https://git.corbet.ch/corbet-libre/cdate/issues"
 
 [project.scripts]
 cdate = "cdate.__main__:main"

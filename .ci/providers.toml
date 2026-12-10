@@ -1,9 +1,9 @@
 schema = 1
 
 [github]
-repository = "corbet-foss/cdate"
+repository = "corbet-libre/cdate"
 workflow = "ccid.yml"
-workflow_sha256 = "a9da3067d150ce8108ac80c256fd0eaec30f6f99ce6624d48b23d8e51c75973e"
+workflow_sha256 = "371845318792344f73b1b6e379ffa84340fab35ee8278bcc3f47bde30c3bc41b"
 checks = ["rust"]
 platform = "linux-x86_64"
 secret_free = true
